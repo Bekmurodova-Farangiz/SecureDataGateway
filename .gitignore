@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Database
+*.db
+
+# Keys (private keys should never be committed)
+keys/*private.pem
+
+# OS
+.DS_Store
+
+# Environment files
+.env
+
+# Docker
+*.log
